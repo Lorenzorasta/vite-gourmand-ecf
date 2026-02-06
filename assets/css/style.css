@@ -1,0 +1,188 @@
+
+/* VARIABLES GLOBALES */
+
+:root {
+    --primary: #e67e22;
+    --dark: #111;
+    --light: #f5f5f5;
+    --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+/* BASE */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--light);
+    color: #333;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* HEADER */
+
+.site-header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    box-shadow: var(--shadow);
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 1.6rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    font-weight: bold;
+}
+
+nav a.active,
+nav a:hover {
+    color: var(--primary);
+}
+
+
+/* HERO */
+
+#hero {
+    position: relative;
+    min-height: 90vh;
+    background-image: url("c:\Users\loren\Pictures\image.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 600px;
+    z-index: 1;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* BOUTON */
+.btn-cta {
+    display: inline-block;
+    margin-top: 25px;
+    background: var(--primary);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+    background: #cf6d17;
+    transform: translateY(-2px);
+}
+
+
+/* PRESENTATION */
+
+.presentation {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.expertise-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.expertise-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    max-width: 300px;
+}
+
+.expertise-card h3 {
+    color: var(--primary);
+}
+
+
+/* AVIS */
+
+#reviews {
+    background: #eee;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.review-card {
+    background: white;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px;
+    border-left: 5px solid var(--primary);
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+}
+
+.rating {
+    color: #f1c40f;
+    font-size: 1.4rem;
+}
+
+.author {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: right;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.site-footer a {
+    color: var(--primary);
+}
